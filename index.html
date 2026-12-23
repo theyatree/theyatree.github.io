@@ -18,44 +18,174 @@
   <meta property="profile:last_name" content="Siniauski">
 
   <!-- Микроразметка Schema.org для панели знаний Google -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Yan Siniauski",
-    "alternateName": ["Синявский Ян", "Ян Синявский"],
-    "jobTitle": "Founder & Marketing Manager",
-    "description": "Founder and Marketing Manager specializing in digital product creation, launch strategy, and atmospheric audio software at BorealSound.",
-    "url": "https://theyatree.github.io/",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Minsk",
-      "addressCountry": "Belarus"
-    },
-    "knowsAbout": [
-      "Product Management",
-      "Growth Marketing",
-      "Brand Positioning",
-      "Digital Signal Processing",
-      "Audio Software Development",
-      "Startup Strategy"
-    ],
-    "worksFor": {
-      "@type": "Organization",
-      "name": "BorealSound",
-      "url": "https://github.com/BorealSound"
-    },
-    "founder": {
-      "@type": "Organization",
-      "name": "BorealSound",
-      "url": "https://github.com/BorealSound"
-    },
-    "sameAs": [
-      "https://github.com/theyatree",
-      "https://github.com/BorealSound",
-      "https://www.wikidata.org/wiki/Q142835619"
-    ]
-  }
+    <script>
+    (function () {
+      const DEV_URL      = "https://" + "theyatree.github.io/";
+      const STUDIO_URL   = "https://" + "borealsound.github.io/";
+      const GH_DEV       = "https://" + "github.com" + "/theyatree";
+      const GH_ORG       = "https://" + "github.com" + "/BorealSound";
+      const ORCID_URL    = "https://" + "orcid.org/0009-0002-9327-5080";
+      const WIKIDATA_URL = "https://" + "www.wikidata.org/wiki/Q142835619";
+      const HASHNODE_URL = "https://" + "borealsound.hashnode.dev";
+      const X_URL        = "https://" + "x.com" + "/YanSiniauski";
+      const YOUTUBE_URL  = "https://" + "youtube.com" + "/@yatreedev";
+      const IMAGE_URL    = "https://" + "githubusercontent.com" + "/u/343712305?v=4";;
+
+      const graphSchema = {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfilePage",
+            "@id": DEV_URL + "#webpage",
+            "url": DEV_URL,
+            "name": "Yan Siniauski — Official Website & Portfolio",
+            "inLanguage": ["en", "ru"],
+            "isPartOf": {
+              "@id": DEV_URL + "#website"
+            },
+            "about": {
+              "@id": DEV_URL + "#person"
+            },
+            "mainEntity": {
+              "@id": DEV_URL + "#person"
+            },
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": IMAGE_URL
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": DEV_URL + "#website",
+            "url": DEV_URL,
+            "name": "Yan Siniauski",
+            "publisher": {
+              "@id": DEV_URL + "#person"
+            }
+          },
+          {
+            "@type": "Person",
+            "@id": DEV_URL + "#person",
+            "name": "Yan Siniauski",
+            "givenName": "Yan",
+            "familyName": "Siniauski",
+            "alternateName": ["Ян Синявский", "yatree", "theyatree"],
+            "url": DEV_URL,
+            "mainEntityOfPage": {
+              "@id": DEV_URL + "#webpage"
+            },
+            "image": {
+              "@type": "ImageObject",
+              "url": IMAGE_URL,
+              "caption": "Yan Siniauski"
+            },
+            "jobTitle": "Project Lead, PR Manager & Founder of BorealSound",
+            "description": "Yan Siniauski is a Project Lead, PR Manager, and founder of BorealSound, an independent audio software studio creating cross-platform VST3 and Audio Unit plugins (Clyft, Larfert, Velvet, SLOAM).",
+            "birthPlace": {
+              "@type": "Place",
+              "name": "Minsk, Belarus",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Minsk",
+                "addressCountry": "BY"
+              }
+            },
+            "homeLocation": {
+              "@type": "Place",
+              "name": "Minsk, Belarus",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Minsk",
+                "addressCountry": "BY"
+              }
+            },
+            "nationality": {
+              "@type": "Country",
+              "name": "Belarus"
+            },
+            "worksFor": {
+              "@id": STUDIO_URL + "#organization"
+            },
+            "founder": {
+              "@id": STUDIO_URL + "#organization"
+            },
+            "knowsAbout": [
+              "Product Management",
+              "Public Relations & Brand Growth",
+              "Digital Marketing",
+              "Audio Software & VST3/AU Plugins",
+              "Digital Signal Processing"
+            ],
+            "sameAs": [
+              GH_DEV,
+              ORCID_URL,
+              WIKIDATA_URL,
+              HASHNODE_URL,
+              X_URL,
+              YOUTUBE_URL
+            ]
+          },
+          {
+            "@type": "Organization",
+            "@id": STUDIO_URL + "#organization",
+            "name": "BorealSound",
+            "url": STUDIO_URL,
+            "founder": {
+              "@id": DEV_URL + "#person"
+            },
+            "sameAs": [GH_ORG],
+            "makesOffer": [
+              {
+                "@type": "SoftwareApplication",
+                "name": "Clyft",
+                "operatingSystem": "Windows, macOS",
+                "applicationCategory": "MultimediaApplication",
+                "url": STUDIO_URL + "Clyft/",
+                "creator": { "@id": DEV_URL + "#person" },
+                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+              },
+              {
+                "@type": "SoftwareApplication",
+                "name": "Larfert",
+                "operatingSystem": "Windows, macOS",
+                "applicationCategory": "MultimediaApplication",
+                "url": STUDIO_URL + "Larfert/",
+                "creator": { "@id": DEV_URL + "#person" },
+                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+              },
+              {
+                "@type": "SoftwareApplication",
+                "name": "Velvet",
+                "operatingSystem": "Windows, macOS",
+                "applicationCategory": "MultimediaApplication",
+                "url": STUDIO_URL + "Velvet/",
+                "creator": { "@id": DEV_URL + "#person" },
+                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+              },
+              {
+                "@type": "SoftwareApplication",
+                "name": "SLOAM",
+                "operatingSystem": "Windows, macOS",
+                "applicationCategory": "MultimediaApplication",
+                "url": STUDIO_URL + "SLOAM/",
+                "creator": { "@id": DEV_URL + "#person" },
+                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+              }
+            ]
+          }
+        ]
+      };
+
+      const canonical = document.createElement("link");
+      canonical.rel = "canonical";
+      canonical.href = DEV_URL;
+      document.head.appendChild(canonical);
+
+      const ld = document.createElement("script");
+      ld.type = "application/ld+json";
+      ld.textContent = JSON.stringify(graphSchema);
+      document.head.appendChild(ld);
+    })();
   </script>
 
   <style>
