@@ -3,32 +3,35 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Yan Siniauski (Синявский Ян) — Founder & Marketing Manager</title>
-  <meta name="description" content="Official page of Yan Siniauski (Синявский Ян) — Founder & Marketing Manager at BorealSound. Building digital products, atmospheric audio software, and indie ventures.">
-  <meta name="keywords" content="Yan Siniauski, Синявский Ян, Ян Синявский, BorealSound, Founder, Marketing Manager, Minsk">
+  <title>Yan Siniauski (Синявский Ян) — Founder &amp; Project Lead</title>
+  <meta name="description" content="Official page of Yan Siniauski (Синявский Ян) — Project Lead, PR Manager &amp; Founder of BorealSound and Difixes. Minsk, Belarus.">
+  <meta name="keywords" content="Yan Siniauski, Синявский Ян, Ян Синявский, BorealSound, Difixes, Founder, Project Lead, Minsk">
   <meta name="author" content="Yan Siniauski">
-  <link rel="canonical" href="https://theyatree.github.io/">
 
-  <!-- Open Graph -->
   <meta property="og:type" content="profile">
-  <meta property="og:title" content="Yan Siniauski (Синявский Ян) — Founder & Marketing Manager">
-  <meta property="og:description" content="Founder & Marketing Manager at BorealSound. Building digital products, managing launches, and driving growth.">
-  <meta property="og:url" content="https://theyatree.github.io/">
+  <meta property="og:title" content="Yan Siniauski (Синявский Ян) — Founder &amp; Project Lead">
+  <meta property="og:description" content="Project Lead, PR Manager &amp; Founder of BorealSound and Difixes.">
   <meta property="profile:first_name" content="Yan">
   <meta property="profile:last_name" content="Siniauski">
 
-  <!-- Микроразметка Schema.org для панели знаний Google -->
-    <script>
+  <script>
     (function () {
-      const DEV_URL      = "https://" + "theyatree.github.io/";
-      const STUDIO_URL   = "https://" + "borealsound.github.io/";
+      const DEV_URL      = "https://" + "theyatree" + ".github.io/";
+      const BOREAL_URL   = "https://" + "borealsound" + ".github.io/";
+      const DIFIXES_URL  = "https://" + "difixes" + ".github.io/";
       const GH_DEV       = "https://" + "github.com" + "/theyatree";
-      const GH_ORG       = "https://" + "github.com" + "/BorealSound";
-      const ORCID_URL    = "https://" + "orcid.org/0009-0002-9327-5080";
-      const HASHNODE_URL = "https://" + "borealsound.hashnode.dev";
+      const GH_BOREAL    = "https://" + "github.com" + "/BorealSound";
+      const GH_DIFIXES   = "https://" + "github.com" + "/Difixes";
+      const ORCID_URL    = "https://" + "orcid.org" + "/0009-0002-9327-5080";
+      const HASHNODE_URL = "https://" + "borealsound" + ".hashnode.dev";
       const X_URL        = "https://" + "x.com" + "/YanSiniauski";
       const YOUTUBE_URL  = "https://" + "youtube.com" + "/@yatreedev";
-      const IMAGE_URL    = "https://" + "githubusercontent.com" + "/u/343712305?v=4";;
+      const IMAGE_URL    = "https://" + "avatars." + "githubusercontent.com" + "/u/343712305?v=4";
+
+      window.SITE_LINKS = {
+        DEV_URL, BOREAL_URL, DIFIXES_URL, GH_DEV, GH_BOREAL,
+        GH_DIFIXES, ORCID_URL, HASHNODE_URL, X_URL, YOUTUBE_URL
+      };
 
       const graphSchema = {
         "@context": "https://schema.org",
@@ -39,15 +42,9 @@
             "url": DEV_URL,
             "name": "Yan Siniauski — Official Website & Portfolio",
             "inLanguage": ["en", "ru"],
-            "isPartOf": {
-              "@id": DEV_URL + "#website"
-            },
-            "about": {
-              "@id": DEV_URL + "#person"
-            },
-            "mainEntity": {
-              "@id": DEV_URL + "#person"
-            },
+            "isPartOf": { "@id": DEV_URL + "#website" },
+            "about": { "@id": DEV_URL + "#person" },
+            "mainEntity": { "@id": DEV_URL + "#person" },
             "primaryImageOfPage": {
               "@type": "ImageObject",
               "url": IMAGE_URL
@@ -58,9 +55,7 @@
             "@id": DEV_URL + "#website",
             "url": DEV_URL,
             "name": "Yan Siniauski",
-            "publisher": {
-              "@id": DEV_URL + "#person"
-            }
+            "publisher": { "@id": DEV_URL + "#person" }
           },
           {
             "@type": "Person",
@@ -68,18 +63,16 @@
             "name": "Yan Siniauski",
             "givenName": "Yan",
             "familyName": "Siniauski",
-            "alternateName": ["Ян Синявский", "yatree", "theyatree"],
+            "alternateName": ["Ян Синявский", "Синявский Ян", "yatree", "theyatree"],
             "url": DEV_URL,
-            "mainEntityOfPage": {
-              "@id": DEV_URL + "#webpage"
-            },
+            "mainEntityOfPage": { "@id": DEV_URL + "#webpage" },
             "image": {
               "@type": "ImageObject",
               "url": IMAGE_URL,
               "caption": "Yan Siniauski"
             },
-            "jobTitle": "Project Lead, PR Manager & Founder of BorealSound",
-            "description": "Yan Siniauski is a Project Lead, PR Manager, and founder of BorealSound, an independent audio software studio creating cross-platform VST3 and Audio Unit plugins (Clyft, Larfert, Velvet, SLOAM).",
+            "jobTitle": "Project Lead, PR Manager & Founder of BorealSound and Difixes",
+            "description": "Yan Siniauski is a Project Lead, PR Manager, and founder of BorealSound (audio software) and Difixes (privacy-first web utilities and browser extensions).",
             "birthPlace": {
               "@type": "Place",
               "name": "Minsk, Belarus",
@@ -102,74 +95,42 @@
               "@type": "Country",
               "name": "Belarus"
             },
-            "worksFor": {
-              "@id": STUDIO_URL + "#organization"
-            },
-            "founder": {
-              "@id": STUDIO_URL + "#organization"
-            },
+            "worksFor": [
+              { "@id": BOREAL_URL + "#organization" },
+              { "@id": DIFIXES_URL + "#organization" }
+            ],
+            "founder": [
+              { "@id": BOREAL_URL + "#organization" },
+              { "@id": DIFIXES_URL + "#organization" }
+            ],
             "knowsAbout": [
               "Product Management",
               "Public Relations & Brand Growth",
               "Digital Marketing",
               "Audio Software & VST3/AU Plugins",
-              "Digital Signal Processing"
+              "Privacy-First Web Utilities & Browser Extensions"
             ],
             "sameAs": [
-              GH_DEV,
-              ORCID_URL,
-              HASHNODE_URL,
-              X_URL,
-              YOUTUBE_URL
+              GH_DEV, ORCID_URL, HASHNODE_URL, X_URL,
+              YOUTUBE_URL, BOREAL_URL, DIFIXES_URL
             ]
           },
           {
             "@type": "Organization",
-            "@id": STUDIO_URL + "#organization",
+            "@id": BOREAL_URL + "#organization",
             "name": "BorealSound",
-            "url": STUDIO_URL,
-            "founder": {
-              "@id": DEV_URL + "#person"
-            },
-            "sameAs": [GH_ORG],
-            "makesOffer": [
-              {
-                "@type": "SoftwareApplication",
-                "name": "Clyft",
-                "operatingSystem": "Windows, macOS",
-                "applicationCategory": "MultimediaApplication",
-                "url": STUDIO_URL + "Clyft/",
-                "creator": { "@id": DEV_URL + "#person" },
-                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
-              },
-              {
-                "@type": "SoftwareApplication",
-                "name": "Larfert",
-                "operatingSystem": "Windows, macOS",
-                "applicationCategory": "MultimediaApplication",
-                "url": STUDIO_URL + "Larfert/",
-                "creator": { "@id": DEV_URL + "#person" },
-                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
-              },
-              {
-                "@type": "SoftwareApplication",
-                "name": "Velvet",
-                "operatingSystem": "Windows, macOS",
-                "applicationCategory": "MultimediaApplication",
-                "url": STUDIO_URL + "Velvet/",
-                "creator": { "@id": DEV_URL + "#person" },
-                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
-              },
-              {
-                "@type": "SoftwareApplication",
-                "name": "SLOAM",
-                "operatingSystem": "Windows, macOS",
-                "applicationCategory": "MultimediaApplication",
-                "url": STUDIO_URL + "SLOAM/",
-                "creator": { "@id": DEV_URL + "#person" },
-                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
-              }
-            ]
+            "url": BOREAL_URL,
+            "founder": { "@id": DEV_URL + "#person" },
+            "sameAs": [GH_BOREAL]
+          },
+          {
+            "@type": "Organization",
+            "@id": DIFIXES_URL + "#organization",
+            "name": "Difixes",
+            "url": DIFIXES_URL,
+            "logo": DIFIXES_URL + "logo.png",
+            "founder": { "@id": DEV_URL + "#person" },
+            "sameAs": [GH_DIFIXES]
           }
         ]
       };
@@ -178,6 +139,11 @@
       canonical.rel = "canonical";
       canonical.href = DEV_URL;
       document.head.appendChild(canonical);
+
+      const ogUrl = document.createElement("meta");
+      ogUrl.setAttribute("property", "og:url");
+      ogUrl.content = DEV_URL;
+      document.head.appendChild(ogUrl);
 
       const ld = document.createElement("script");
       ld.type = "application/ld+json";
@@ -225,7 +191,6 @@
 
     .reveal.visible { opacity: 1; transform: translateY(0); }
 
-    /* Верхняя панель: статус + переключатель языка */
     .top-bar {
       display: flex;
       justify-content: space-between;
@@ -261,7 +226,6 @@
       50% { opacity: 0.35; transform: scale(0.85); }
     }
 
-    /* Переключатель языка EN / RU */
     .lang-switch {
       display: inline-flex;
       background: var(--bg-card);
@@ -288,11 +252,8 @@
       color: var(--text-main);
     }
 
-    .lang-btn:hover:not(.active) {
-      color: var(--text-secondary);
-    }
+    .lang-btn:hover:not(.active) { color: var(--text-secondary); }
 
-    /* Заголовок и описание */
     h1 {
       font-size: clamp(2.2rem, 5vw, 2.85rem);
       font-weight: 700;
@@ -328,7 +289,6 @@
       font-weight: 600;
     }
 
-    /* Карточки с эффектом Spotlight Hover */
     .spotlight-card {
       position: relative;
       background: var(--bg-card);
@@ -355,11 +315,17 @@
     .spotlight-card:hover::before { opacity: 1; }
     .spotlight-card:hover { border-color: var(--border-hover); }
 
+    .ventures-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 52px;
+    }
+
     .project-card {
       display: block;
       text-decoration: none;
       padding: 22px 24px;
-      margin-bottom: 52px;
     }
 
     .project-card:hover { transform: translateY(-3px); }
@@ -393,7 +359,6 @@
     .project-card:hover .arrow { transform: translate(3px, -3px); color: var(--text-main); }
     .project-desc { font-size: 0.95rem; color: var(--text-secondary); }
 
-    /* Сетка компетенций */
     .focus-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
@@ -401,9 +366,7 @@
       margin-bottom: 52px;
     }
 
-    .focus-item {
-      padding: 18px 20px;
-    }
+    .focus-item { padding: 18px 20px; }
 
     .focus-item h3 {
       font-size: 0.94rem;
@@ -418,7 +381,6 @@
       line-height: 1.5;
     }
 
-    /* Ссылки */
     .links-row {
       display: flex;
       flex-wrap: wrap;
@@ -438,7 +400,6 @@
 
     .link-pill:hover { transform: translateY(-2px); }
 
-    /* Скрытый SEO-блок, чтобы поисковики индексировали оба языка сразу */
     .seo-alt {
       position: absolute;
       width: 1px;
@@ -471,43 +432,58 @@
       </div>
 
       <h1 data-i18n="name">Yan Siniauski</h1>
-      <div class="role" data-i18n="role">Founder & Marketing Manager</div>
+      <div class="role" data-i18n="role">Project Lead, PR Manager &amp; Founder</div>
 
       <p class="bio" data-i18n="bio">
-        Operating at the intersection of <strong>product vision</strong>, <strong>strategy</strong>, and <strong>growth marketing</strong>. I conceptualize digital products, lead development workflows, and bring indie ventures to market. Currently leading <strong>BorealSound</strong>.
+        Operating at the intersection of <strong>product vision</strong>, <strong>strategy</strong>, and <strong>growth marketing</strong>. I conceptualize digital products, lead development workflows, and bring indie ventures to market—leading <strong>BorealSound</strong> and <strong>Difixes</strong>.
       </p>
     </header>
 
     <section class="reveal" style="transition-delay: 0.1s;">
-      <div class="section-title" data-i18n="venturesTitle">Current Venture</div>
-      <a href="https://github.com/BorealSound" target="_blank" rel="noopener" class="spotlight-card project-card">
-        <div class="project-header">
-          <div class="project-name">
-            <span>BorealSound</span>
-            <span class="project-tag" data-i18n="projectTag">Founder & Lead</span>
+      <div class="section-title" data-i18n="venturesTitle">Founded Ventures</div>
+      <div class="ventures-stack">
+        <a data-href="BOREAL_URL" href="#" target="_blank" rel="noopener" class="spotlight-card project-card">
+          <div class="project-header">
+            <div class="project-name">
+              <span>BorealSound</span>
+              <span class="project-tag" data-i18n="project1Tag">Audio Software</span>
+            </div>
+            <span class="arrow">↗</span>
           </div>
-          <span class="arrow">↗</span>
-        </div>
-        <p class="project-desc" data-i18n="projectDesc">
-          Independent audio software studio developing a signature line of atmospheric & experimental VST3 plugins for Windows.
-        </p>
-      </a>
+          <p class="project-desc" data-i18n="project1Desc">
+            Independent audio software studio developing zero-latency VST3 and Audio Unit plugins for Windows and macOS (Clyft, Larfert, Velvet, SLOAM).
+          </p>
+        </a>
+
+        <a data-href="DIFIXES_URL" href="#" target="_blank" rel="noopener" class="spotlight-card project-card">
+          <div class="project-header">
+            <div class="project-name">
+              <span>Difixes</span>
+              <span class="project-tag" data-i18n="project2Tag">Digital R&amp;D</span>
+            </div>
+            <span class="arrow">↗</span>
+          </div>
+          <p class="project-desc" data-i18n="project2Desc">
+            Independent software laboratory building strict, zero-server web utilities, privacy-first browser extensions, and structured web tools.
+          </p>
+        </a>
+      </div>
     </section>
 
     <section class="reveal" style="transition-delay: 0.18s;">
-      <div class="section-title" data-i18n="focusTitle">Focus & Expertise</div>
+      <div class="section-title" data-i18n="focusTitle">Focus &amp; Expertise</div>
       <div class="focus-grid">
         <div class="spotlight-card focus-item">
           <h3 data-i18n="f1Title">Product Strategy</h3>
           <p data-i18n="f1Desc">Turning raw concepts into structured roadmaps, MVPs, and cohesive product ecosystems.</p>
         </div>
         <div class="spotlight-card focus-item">
-          <h3 data-i18n="f2Title">Growth & Launches</h3>
-          <p data-i18n="f2Desc">Positioning, release campaigns, and organic community traction for independent products.</p>
+          <h3 data-i18n="f2Title">Growth &amp; Launches</h3>
+          <p data-i18n="f2Desc">Positioning, release campaigns, and organic search traction for independent products.</p>
         </div>
         <div class="spotlight-card focus-item">
-          <h3 data-i18n="f3Title">Audio & DSP</h3>
-          <p data-i18n="f3Desc">Designing atmospheric sound processing tools and experimental VST3 workflows.</p>
+          <h3 data-i18n="f3Title">Web &amp; Audio Tools</h3>
+          <p data-i18n="f3Desc">Designing privacy-first utilities, browser extensions, and real-time DSP workflows.</p>
         </div>
       </div>
     </section>
@@ -515,60 +491,84 @@
     <section class="reveal" style="transition-delay: 0.25s;">
       <div class="section-title" data-i18n="connectTitle">Official Profiles</div>
       <div class="links-row">
-        <a href="https://github.com/theyatree" target="_blank" rel="noopener" class="spotlight-card link-pill">
+        <a data-href="X_URL" href="#" target="_blank" rel="noopener" class="spotlight-card link-pill">
+          <span>X · @YanSiniauski</span>
+        </a>
+        <a data-href="YOUTUBE_URL" href="#" target="_blank" rel="noopener" class="spotlight-card link-pill">
+          <span>YouTube · @yatreedev</span>
+        </a>
+        <a data-href="GH_DEV" href="#" target="_blank" rel="noopener" class="spotlight-card link-pill">
           <span>GitHub · @theyatree</span>
         </a>
-        <a href="https://github.com/BorealSound" target="_blank" rel="noopener" class="spotlight-card link-pill">
-          <span>Studio · @BorealSound</span>
+        <a data-href="BOREAL_URL" href="#" target="_blank" rel="noopener" class="spotlight-card link-pill">
+          <span>Studio · BorealSound</span>
+        </a>
+        <a data-href="DIFIXES_URL" href="#" target="_blank" rel="noopener" class="spotlight-card link-pill">
+          <span>Lab · Difixes</span>
+        </a>
+        <a data-href="ORCID_URL" href="#" target="_blank" rel="noopener" class="spotlight-card link-pill">
+          <span>ORCID</span>
+        </a>
+        <a data-href="HASHNODE_URL" href="#" target="_blank" rel="noopener" class="spotlight-card link-pill">
+          <span>Blog</span>
         </a>
       </div>
     </section>
 
-    <!-- Дублирующий текст для мгновенной индексации русского имени роботами без клика -->
     <div class="seo-alt">
-      Синявский Ян (Ян Синявский) — основатель и маркетинговый менеджер студии аудио-софта BorealSound (Минск, Беларусь).
+      Синявский Ян (Ян Синявский) — руководитель проектов, PR-менеджер и основатель студий BorealSound и Difixes (Минск, Беларусь).
     </div>
   </main>
 
   <script>
+    document.querySelectorAll("[data-href]").forEach(el => {
+      const key = el.getAttribute("data-href");
+      if (window.SITE_LINKS && window.SITE_LINKS[key]) {
+        el.href = window.SITE_LINKS[key];
+      }
+    });
+
     const translations = {
       en: {
         status: "Minsk, Belarus · Building Indie Ventures",
         name: "Yan Siniauski",
-        role: "Founder & Marketing Manager",
-        bio: "Operating at the intersection of <strong>product vision</strong>, <strong>strategy</strong>, and <strong>growth marketing</strong>. I conceptualize digital products, lead development workflows, and bring indie ventures to market. Currently leading <strong>BorealSound</strong>.",
-        venturesTitle: "Current Venture",
-        projectTag: "Founder & Lead",
-        projectDesc: "Independent audio software studio developing a signature line of atmospheric & experimental VST3 plugins for Windows.",
+        role: "Project Lead, PR Manager & Founder",
+        bio: "Operating at the intersection of <strong>product vision</strong>, <strong>strategy</strong>, and <strong>growth marketing</strong>. I conceptualize digital products, lead development workflows, and bring indie ventures to market—leading <strong>BorealSound</strong> and <strong>Difixes</strong>.",
+        venturesTitle: "Founded Ventures",
+        project1Tag: "Audio Software",
+        project1Desc: "Independent audio software studio developing zero-latency VST3 and Audio Unit plugins for Windows and macOS (Clyft, Larfert, Velvet, SLOAM).",
+        project2Tag: "Digital R&D",
+        project2Desc: "Independent software laboratory building strict, zero-server web utilities, privacy-first browser extensions, and structured web tools.",
         focusTitle: "Focus & Expertise",
         f1Title: "Product Strategy",
         f1Desc: "Turning raw concepts into structured roadmaps, MVPs, and cohesive product ecosystems.",
         f2Title: "Growth & Launches",
-        f2Desc: "Positioning, release campaigns, and organic community traction for independent products.",
-        f3Title: "Audio & DSP",
-        f3Desc: "Designing atmospheric sound processing tools and experimental VST3 workflows.",
+        f2Desc: "Positioning, release campaigns, and organic search traction for independent products.",
+        f3Title: "Web & Audio Tools",
+        f3Desc: "Designing privacy-first utilities, browser extensions, and real-time DSP workflows.",
         connectTitle: "Official Profiles"
       },
       ru: {
         status: "Минск, Беларусь · Запуск цифровых продуктов",
         name: "Синявский Ян",
-        role: "Основатель и маркетинговый менеджер",
-        bio: "Работаю на стыке <strong>продуктового видения</strong>, <strong>стратегии</strong> и <strong>маркетинга роста</strong>. Придумываю концепции цифровых продуктов, выстраиваю разработку и вывожу независимые проекты на рынок. Сейчас развиваю студию <strong>BorealSound</strong>.",
-        venturesTitle: "Текущий проект",
-        projectTag: "Основатель",
-        projectDesc: "Независимая студия аудио-софта, создающая фирменную линейку атмосферных и экспериментальных VST3-плагинов для Windows.",
+        role: "Руководитель проектов, PR-менеджер и основатель",
+        bio: "Работаю на стыке <strong>продуктового видения</strong>, <strong>стратегии</strong> и <strong>маркетинга роста</strong>. Придумываю концепции цифровых продуктов, выстраиваю разработку и вывожу независимые проекты на рынок — развиваю студии <strong>BorealSound</strong> и <strong>Difixes</strong>.",
+        venturesTitle: "Проекты и студии",
+        project1Tag: "Аудио-софт",
+        project1Desc: "Независимая студия аудио-софта, создающая кроссплатформенные VST3 и Audio Unit плагины с нулевой задержкой для Windows и macOS (Clyft, Larfert, Velvet, SLOAM).",
+        project2Tag: "Цифровая лаборатория",
+        project2Desc: "Независимая лаборатория софта, создающая строгие клиентские веб-утилиты без серверов, расширения для браузера и структурированные веб-инструменты.",
         focusTitle: "Фокус и компетенции",
         f1Title: "Продуктовая стратегия",
         f1Desc: "Превращение идей в четкие дорожные карты, MVP и цельные продуктовые экосистемы.",
         f2Title: "Маркетинг и запуски",
         f2Desc: "Позиционирование, релизные кампании и органический рост аудитории вокруг независимых продуктов.",
-        f3Title: "Аудио и DSP",
-        f3Desc: "Проектирование атмосферных инструментов обработки звука и экспериментальных VST3-плагинов.",
+        f3Title: "Веб и аудио-инструменты",
+        f3Desc: "Проектирование приватных утилит, расширений для браузера и DSP-плагинов.",
         connectTitle: "Официальные профили"
       }
     };
 
-    // Переключение языка EN / RU
     const langBtns = document.querySelectorAll(".lang-btn");
     langBtns.forEach(btn => {
       btn.addEventListener("click", () => {
@@ -586,7 +586,6 @@
       });
     });
 
-    // Эффект Spotlight Hover при движении курсора по карточкам
     document.querySelectorAll(".spotlight-card").forEach(card => {
       card.addEventListener("mousemove", e => {
         const rect = card.getBoundingClientRect();
@@ -595,7 +594,6 @@
       });
     });
 
-    // Плавное появление блоков
     document.addEventListener("DOMContentLoaded", () => {
       const elements = document.querySelectorAll(".reveal");
       const observer = new IntersectionObserver((entries) => {
